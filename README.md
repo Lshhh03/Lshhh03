@@ -1,8 +1,12 @@
 # 你好，我是 Lshhh03
 
+![](assets/profile-banner.png)
+
 这里分享显微三维重建项目的图像、聚焦曲线和实验结果。
 
-[打开 SFF 仓库](https://github.com/Lshhh03/SFF) · [技术流程](#技术流程) · [公开资料](#公开资料)
+[<img src="assets/badge-repository.png" alt="打开 SFF 仓库" width="108">](https://github.com/Lshhh03/SFF)
+[<img src="assets/badge-method.png" alt="跳到技术流程" width="108">](#技术流程)
+[<img src="assets/badge-materials.png" alt="跳到公开资料" width="108">](#公开资料)
 
 ## SFF · 显微表面形貌重建
 
@@ -14,6 +18,15 @@
 2. **测量局部聚焦度** · 对每层图像，在各像素的邻域内计算清晰程度。
 3. **构建聚焦响应曲线** · 将同一像素在各 Z 位置的聚焦度按顺序连成曲线。
 4. **估计深度并重建形貌** · 利用响应峰值所在的 Z 位置估计深度，将各点的深度汇总为深度图或点云。
+
+<details>
+<summary><strong>展开技术流程图</strong></summary>
+
+[![SFF 技术流程示意图](assets/sff-workflow.png)](assets/sff-workflow.png)
+
+图中的聚焦响应曲线和深度曲面均为示意。
+
+</details>
 
 ## 公开资料
 
